@@ -15,7 +15,7 @@ I'm currently learning and improving my skills through hands-on practice and pro
 - 🌐 Networking & Web Technologies
 - 💻 Problem Solving
 
-🛠️ Technologies & Tools : 
+🛠️ Technologies & Tools : //
 
 - Python
 - Linux / Linux Server
